@@ -1,8 +1,10 @@
 # Hi, I'm Hayes 👋
 
-Backend-focused Computer Science graduate based in Melbourne, Australia.
+I'm a Computer Science graduate from Deakin University, based in Melbourne, Australia, with a focus on backend software engineering.
 
-I primarily work with **C#, ASP.NET Core, Python, PostgreSQL, and Docker**, with a growing interest in distributed systems, reliability, and how software behaves in production.
+I build APIs and data-driven applications with C#, ASP.NET Core, Python, and PostgreSQL. I'm currently learning TypeScript and NestJS through a simulated IoT controller, focusing on domain modelling, testing, and reliable event processing.
+
+I'm looking for graduate and junior software engineering opportunities, particularly in backend and API development.
 
 ---
 
@@ -24,7 +26,7 @@ I primarily work with **C#, ASP.NET Core, Python, PostgreSQL, and Docker**, with
 
 **Backend**
 
-`ASP.NET Core` `FastAPI` `Node.js` `Express.js` `REST APIs`
+`ASP.NET Core` `FastAPI` `Node.js` `Express.js` `REST APIs` `NestJS`
 
 **Data**
 
@@ -37,40 +39,42 @@ I primarily work with **C#, ASP.NET Core, Python, PostgreSQL, and Docker**, with
 ---
 
 ## Selected Projects
+### IoT AirCon Control — actively developing
 
-### 🔗 URL Shortener
-Backend service built with **ASP.NET Core, PostgreSQL, Redis, RabbitMQ, and Docker**.
+A simulated home air-conditioning controller built with TypeScript and NestJS.
 
-- Unique short-code generation with collision handling
-- Redis caching and cache invalidation
-- Asynchronous click analytics using RabbitMQ
-- REST endpoints for redirects, CRUD, and statistics
+- Pure domain rules for heating, cooling, and hysteresis.
+- Explicit handling of duplicate, conflicting, and out-of-order temperature events.
+- Application tests covering state updates, transition history, and retries without repeated business effects.
+- Architecture decisions documented as ADRs.
 
-[View repository](https://github.com/HaydenDuong/url_shortening_service)
+PostgreSQL persistence and MQTT integration are the next development stages. The project does not control physical equipment.
 
----
-
-### 💰 Expense Management API
-Expense tracking backend built with **ASP.NET Core, EF Core, PostgreSQL, JWT, and Docker**.
-
-- JWT authentication with refresh token rotation and revocation
-- User-scoped expense management
-- Filtering, sorting, pagination, and total counts
-- Relational modelling including many-to-many tags
-
-[View repository](https://github.com/HaydenDuong/expense_management_platform)
+[Explore the project →](https://github.com/HaydenDuong/IoT-AirCon-Control)
 
 ---
 
-### 🎫 LottoAI
-Lottery ticket verification prototype built with **FastAPI, PostgreSQL, YOLO, EasyOCR, and Docker**.
+### 🎫 LottoAI - internship project
 
-- Image processing and OCR pipeline
-- Backend APIs and database integration
-- Lottery result scraping and prize-checking logic
-- JWT and Google OAuth authentication
+A computer vision and OCR prototype developed during my software engineering internship at Cốc Cốc, as part of Deakin University's industry placement.
 
-[View repository](https://github.com/HaydenDuong/lottoai)
+- YOLO detects the number region in lottery ticket images.
+- EasyOCR extracts digits for comparison with stored draw results.
+- FastAPI and PostgreSQL support result checking and user data.
+- React provides the web interface.
+
+Published for portfolio and learning purposes with my internship supervisor's permission.
+
+[Explore the project →](https://github.com/HaydenDuong/lottoai)
+
+---
+
+### Other Backend Projects
+
+| Project | Status | Implemented features |
+| --- | --- | --- |
+| [URL Shortening Service](https://github.com/HaydenDuong/url_shortening_service) | Completed | ASP.NET Core API with PostgreSQL persistence, Redis caching, RabbitMQ click analytics, URL expiration, and rate limiting |
+| [Expense Management API](https://github.com/HaydenDuong/expense_management_platform) | Development paused | ASP.NET Core API with JWT authentication, refresh tokens, user-scoped expenses, querying, and receipt upload validation |
 
 ---
 
@@ -80,12 +84,6 @@ Lottery ticket verification prototype built with **FastAPI, PostgreSQL, YOLO, Ea
 - System design and distributed systems
 - Cloud deployment and infrastructure
 - Reliability and production-oriented engineering
-
----
-
-## Currently
-
-I'm currently looking for **graduate and junior software engineering opportunities**, particularly roles involving backend systems, APIs, infrastructure, or operational software.
 
 ---
 
