@@ -20,7 +20,7 @@ I primarily work with **C#, ASP.NET Core, Python, PostgreSQL, and Docker**, with
 
 **Languages**
 
-`C#` `Python` `JavaScript`
+`C#` `Python` `JavaScript` `TypeScript` `html` `css`
 
 **Backend**
 
